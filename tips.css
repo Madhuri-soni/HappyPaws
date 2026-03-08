@@ -1,0 +1,334 @@
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #fff6e9, #ffffff);
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+button {
+  font-family: "Poppins", sans-serif;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.tips-header {
+  text-align: center;
+  padding: 60px 20px 30px;
+}
+
+.tips-header h1 {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #ff7a00;
+}
+
+.tips-header p {
+  color: #555;
+  max-width: 500px;
+  margin: 10px auto;
+}
+
+.back-btn {
+  text-decoration: none;
+  background: #ffe0ea;
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: #333;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 15px;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #ff7a00;
+  color: white;
+}
+
+/* ============================= */
+/* FILTER BUTTONS */
+/* ============================= */
+
+.filter-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  border: none;
+  background: #ffe0ea;
+  padding: 10px 18px;
+  margin: 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #ff7a00;
+  color: white;
+}
+.action-btn {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #ffe0ea;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.action-btn:hover {
+  background: #ff7a00;
+  color: white;
+}
+
+/* ============================= */
+/* TOOL CARD (Nutrition Calculator) */
+/* ============================= */
+
+#toolContainer {
+  width: 100%;
+}
+
+.tool-card {
+  width: 95%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #ffffff, #fff0f5);
+  box-shadow: 0 15px 35px rgba(255, 122, 0, 0.15);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tool-card h2 {
+  font-family: "Baloo 2", cursive;
+  color: #ff4f9a;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Inputs */
+
+.tool-card input,
+.tool-card select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.tool-card input:focus,
+.tool-card select:focus {
+  border-color: #ff7a00;
+  box-shadow: 0 0 0 3px rgba(255, 122, 0, 0.15);
+}
+
+/* Button inside tool */
+
+.tool-card button {
+  background: #ffe0ea;
+  color: #333;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.tool-card button:hover {
+  background: #ff7a00;
+  color: white;
+}
+
+/* ============================= */
+/* RESULT CARD */
+/* ============================= */
+
+.result-card {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fff6f9, #ffeef4);
+  border: 1px solid rgba(255, 79, 154, 0.2);
+  box-shadow: 0 8px 20px rgba(255, 79, 154, 0.1);
+}
+
+.result-card h3 {
+  font-family: "Baloo 2", cursive;
+  color: #ff4f9a;
+  margin-bottom: 10px;
+}
+
+.result-card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.result-card ul {
+  padding-left: 18px;
+  margin-top: 10px;
+}
+
+/* ============================= */
+/* TIP CARDS */
+/* ============================= */
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.tip-card {
+  background: linear-gradient(145deg, #ffffff, #fff2f6);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(255, 122, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-8px);
+}
+
+.tip-card h3 {
+  font-family: "Baloo 2", cursive;
+  margin-bottom: 10px;
+  color: #ff4f9a;
+}
+
+.tip-card p {
+  color: #555;
+  line-height: 1.6;
+}
+.treat-search {
+  margin-top: 20px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.treat-search input {
+  width: 60%;
+  max-width: 200px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  font-size: 0.85rem;
+}
+
+.treat-search button {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: none;
+  background: #ffe0ea;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.3s ease;
+}
+
+.treat-search button:hover {
+  background: #ff7a00;
+  color: white;
+}
+
+#treatResult {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.vaccination-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.vaccination-form input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.vaccination-form button {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #ff7a00;
+  color: white;
+  cursor: pointer;
+}
+
+.vaccination-form button:hover {
+  background: #ff4f9a;
+}
+#vaccineList ul li {
+  margin-bottom: 12px;
+}
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+  .tips-header {
+    padding: 40px 15px;
+  }
+
+  .tool-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .tool-card {
+    padding: 18px;
+  }
+
+  .tool-card input,
+  .tool-card select {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .filter-btn {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+}

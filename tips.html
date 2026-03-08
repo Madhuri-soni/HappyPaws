@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Explore Tips | Happy Paws</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="tips.css" />
+  </head>
+  <body>
+    <header class="tips-header">
+      <a href="index.html" class="back-btn">← Back</a>
+      <h1>🐾 Explore Dog Care Tips</h1>
+      <p>Helpful, simple and practical advice for every pet lover.</p>
+    </header>
+
+    <section class="filter-section">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="nutrition">Nutrition</button>
+      <button class="filter-btn" data-category="training">Training</button>
+      <button class="filter-btn" data-category="health">Health</button>
+    </section>
+    <div id="toolContainer"></div>
+
+    <section class="tips-grid">
+      <div class="tip-card" data-category="nutrition">
+        <h3>Balanced Meals</h3>
+        <p>Feed at the same time daily to build healthy routine.</p>
+        <button class="action-btn" id="mealPlanBtn">Calculate Meal Plan</button>
+      </div>
+      <div class="tip-card" data-category="training">
+        <h3>Potty Training</h3>
+        <p>Help your puppy learn where and when to pee/poop.</p>
+        <button class="action-btn" id="pottyGuideBtn">
+          Start Potty Training Guide
+        </button>
+      </div>
+
+      <div class="tip-card" data-category="training">
+        <h3>Basic Commands</h3>
+        <p>Teach sit, stay, come, down — the essentials.</p>
+        <button class="action-btn" id="basicCommandsBtn">
+          Teach Basic Commands
+        </button>
+      </div>
+
+      <div class="tip-card" data-category="training">
+        <h3>Fix Behaviour Problems</h3>
+        <p>Jumping, biting, barking, leash pulling — solve it step-by-step.</p>
+        <button class="action-btn" id="behaviourFixBtn">
+          Fix Behaviour Problems
+        </button>
+      </div>
+
+      <div class="tip-card" data-category="health">
+        <h3>Weekly Weight Check</h3>
+        <p>Monitor weight regularly to prevent obesity.</p>
+        <button class="action-btn" id="idealWeightBtn">
+          Check Ideal Weight
+        </button>
+      </div>
+
+      <div class="tip-card" data-category="health">
+        <h3>Vaccination Guide</h3>
+        <p>Know the key vaccines and the usual schedule for dogs.</p>
+        <button class="action-btn" id="vaccineScheduleBtn">
+          View Vaccination Schedule
+        </button>
+      </div>
+
+      <div class="tip-card" data-category="health">
+        <h3>Health Warning Signs</h3>
+        <p>Spot early symptoms and know when to contact a vet.</p>
+        <button class="action-btn" id="warningSignsBtn">
+          Check Warning Signs
+        </button>
+      </div>
+      <div class="tip-card" data-category="nutrition">
+        <h3>Safe Treats</h3>
+        <p>Avoid chocolate, grapes, and onions.</p>
+        <button class="action-btn" id="safeTreatBtn">
+          View Safe Treat List
+        </button>
+      </div>
+    </section>
+
+    <script src="tips.js"></script>
+  </body>
+</html>

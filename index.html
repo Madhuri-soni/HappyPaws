@@ -1,0 +1,257 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Paws</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <span class="brand-mark">🐾</span>
+          <span class="brand-name">Happy Paws</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#why">Why Happy Paws?</a>
+          <a href="#tips">Tips</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav">
+        <a href="#why">Why Happy Paws?</a>
+        <a href="#tips">Tips</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <!-- HERO / INTRO -->
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <!-- LEFT -->
+          <div class="hero-left">
+            <p class="welcome">Welcome to <span class="paw">🐾</span></p>
+
+            <h1 class="title">Happy Paws</h1>
+
+            <p class="subtitle">
+              Your friendly guide to a healthier, happier dog—nutrition,
+              training, growth tracking, and vet-ready advice.
+            </p>
+
+            <div class="cta-row">
+              <button class="btn btn-primary" id="getStartedBtn">
+                Get Started
+              </button>
+              <a class="btn btn-ghost" href="#why">Why Happy Paws?</a>
+            </div>
+
+            <div class="pill-row" aria-label="Highlights">
+              <span class="pill">🍖 Nutrition</span>
+              <span class="pill">📈 Growth</span>
+              <span class="pill">🩺 Vet Tips</span>
+              <span class="pill">🎾 Play</span>
+            </div>
+          </div>
+
+          <!-- RIGHT -->
+          <div class="hero-right">
+            <div class="image-wrap">
+              <!-- Replace with your image -->
+              <img src="labimage.jpeg" alt="Cute happy dog" class="dog-img" />
+
+              <!-- Overlay circles -->
+              <div
+                class="bubble bubble-checklist"
+                aria-label="Puppy care checklist"
+              >
+                <h3>Puppy Care</h3>
+                <ul>
+                  <li>✓ Vaccination</li>
+                  <li>✓ Grooming</li>
+                  <li>✓ Training</li>
+                </ul>
+              </div>
+
+              <div class="bubble bubble-weight" aria-label="Ideal weight">
+                <h3>Ideal Weight</h3>
+                <p class="weight">12 kg</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY HAPPY PAWS -->
+      <section class="section" id="why">
+        <div class="container why-grid">
+          <div class="why-card">
+            <h2>Why Happy Paws?</h2>
+            <p>
+              Because pet parenting should feel easy and joyful. Happy Paws
+              gives you quick, trusted guidance— so you can feed better, train
+              smarter, and track growth confidently.
+            </p>
+
+            <div class="why-points">
+              <div class="point">
+                <span class="icon">✨</span>
+                <div>
+                  <h4>Simple guidance</h4>
+                  <p>Short, actionable tips you can use today.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <span class="icon">🧡</span>
+                <div>
+                  <h4>Made for pet lovers</h4>
+                  <p>Warm design, friendly tone, and practical info.</p>
+                </div>
+              </div>
+
+              <div class="point">
+                <span class="icon">📌</span>
+                <div>
+                  <h4>Organized & trackable</h4>
+                  <p>Follow routines and spot changes early.</p>
+                </div>
+              </div>
+            </div>
+
+            <a class="btn btn-primary" href="tips.html">Explore Tips</a>
+          </div>
+
+          <div class="why-side">
+            <div class="soft-card">
+              <h3>Dog Mood Translator</h3>
+              <p class="muted">
+                Choose what your dog is doing right now and we’ll help you
+                understand what it might mean.
+              </p>
+
+              <form class="quick-form" id="moodForm">
+                <label>
+                  Pup name
+                  <input type="text" id="dogName" placeholder="e.g., Bruno" />
+                </label>
+
+                <label>
+                  What is your dog doing?
+                  <select id="dogMood">
+                    <option value="wagging-fast">Wagging tail fast</option>
+                    <option value="wagging-slow">Wagging tail slowly</option>
+                    <option value="rolling-back">Rolling on back</option>
+                    <option value="zoomies">
+                      Running around suddenly (zoomies)
+                    </option>
+                    <option value="head-tilt">Tilting head</option>
+                    <option value="staring">Staring at you</option>
+                    <option value="following">Following you everywhere</option>
+                    <option value="hiding">
+                      Hiding or avoiding interaction
+                    </option>
+                    <option value="barking">Excessive barking</option>
+                    <option value="chewing">Chewing everything</option>
+                    <option value="licking">Licking you often</option>
+                    <option value="pacing">Pacing around the house</option>
+                  </select>
+                </label>
+
+                <button class="btn btn-ghost" type="submit">
+                  Understand My Dog
+                </button>
+              </form>
+
+              <div class="mood-result" id="moodResult" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TIPS -->
+      <section class="section" id="tips">
+        <div class="container">
+          <div class="section-head">
+            <h2>Today’s Tips</h2>
+            <p class="muted">Small habits that make a big difference.</p>
+          </div>
+
+          <div class="cards">
+            <article class="tip-card">
+              <h3>Balanced Meals</h3>
+              <p>
+                Keep meal timing consistent. Puppies do best with routine
+                feeding.
+              </p>
+              <span class="tag">Nutrition</span>
+            </article>
+
+            <article class="tip-card">
+              <h3>Positive Training</h3>
+              <p>Reward good behavior immediately. Short sessions work best.</p>
+              <span class="tag">Training</span>
+            </article>
+
+            <article class="tip-card">
+              <h3>Track Weight</h3>
+              <p>
+                Weigh weekly to spot changes early and adjust food accordingly.
+              </p>
+              <span class="tag">Growth</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container contact">
+          <div>
+            <h2>Stay in the loop 🐾</h2>
+            <p class="muted">Get simple tips once a week (no spam).</p>
+          </div>
+
+          <form class="newsletter" id="newsletter">
+            <input type="email" id="email" placeholder="Your email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+
+          <p class="mini" id="newsMsg" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Happy Paws</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
